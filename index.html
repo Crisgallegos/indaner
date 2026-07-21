@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indaner SpA — Ingeniería de Izaje Industrial</title>
+  <meta name="description"
+    content="Representante oficial SWF Krantechnik en Chile. Mantenimiento, modernización y suministro de equipos de izaje. ISO 9001:2015.">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- JavaScript -->
+  <script src="assets/js/main.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ======== NAVEGACIÓN ======== -->
+  <header class="site-nav" id="site-nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#inicio" aria-label="Ir al inicio">
+          <img src="assets/img/logo-web.svg" width="90" height="90" alt="INDANER SpA">
+        </a>
+
+        <nav>
+          <ul class="nav-links" id="desktop-nav">
+            <li><a href="#inicio" class="active">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions" style="display:flex;align-items:center;gap:1.5rem;">
+          <a href="https://wa.me/56988062922" target="_blank" rel="noopener"
+            style="display:flex;align-items:center;gap:0.375rem;font-size:0.8125rem;color:#64748B;text-decoration:none;font-weight:500;transition:color 0.2s;"
+            onmouseover="this.style.color='#1000F9'" onmouseout="this.style.color='#64748B'">
+            <img src="assets/img/icon-whatsapp.svg" width="16" height="16" alt="" aria-hidden="true">
+            +56 9 8806 2922
+          </a>
+          <a href="#contacto" class="nav-cta">Solicitar diagnóstico</a>
+        </div>
+
+        <button class="menu-toggle" id="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+          <svg id="icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0F1C32" stroke-width="2">
+            <path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round" />
+          </svg>
+          <svg id="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0F1C32" stroke-width="2"
+            style="display:none">
+            <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile nav -->
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="#inicio" class="mobile-link">Inicio</a>
+    <a href="#nosotros" class="mobile-link">Nosotros</a>
+    <a href="#servicios" class="mobile-link">Servicios</a>
+    <a href="#productos" class="mobile-link">Productos</a>
+    <a href="#proyectos" class="mobile-link">Proyectos</a>
+    <a href="#contacto" class="mobile-link">Contacto</a>
+    <a href="https://wa.me/56988062922" target="_blank" rel="noopener"
+      style="margin-top:auto;color:#1000F9;font-size:0.875rem;text-decoration:none;">
+      +56 9 8806 2922 — WhatsApp
+    </a>
+  </div>
+
+  <!-- ======== HERO ======== -->
+  <section class="hero" id="inicio">
+    <!-- Video de fondo industrial -->
+    <div class="hero-video-bg">
+      <video autoplay muted loop playsinline poster="assets/img/tecle-swf.png">
+        <source src="assets/movie/video.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container-wide">
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-eyebrow">Representante oficial SWF Krantechnik — Chile</p>
+          <h1>
+            Cada tonelada que levantas depende de un detalle que <em>no puede fallar.</em>
+          </h1>
+          <p class="hero-desc">
+            Mantenimiento, modernización e inspección de puentes grúa, polipastos y sistemas de izaje.
+            Ingeniería certificada ISO 9001:2015 para operaciones que no se detienen.
+          </p>
+          <div class="hero-actions">
+            <a href="#contacto" class="btn-hero-primary">Solicitar diagnóstico técnico</a>
+            <a href="#proyectos" class="btn-hero-ghost">Ver proyectos</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-visual-glow"></div>
+          <img src="assets/img/tecle-swf.png" alt="Tecle SWF Krantechnik NOVA²" loading="eager">
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom meta strip -->
+    <div class="hero-meta">
+      <div class="container">
+        <div class="hero-meta-inner">
+          <div class="hero-meta-item">
+            <div class="hero-meta-value">ISO 9001</div>
+            <div class="hero-meta-label">Certificación vigente</div>
+          </div>
+          <div class="hero-meta-item">
+            <div class="hero-meta-value">250 t</div>
+            <div class="hero-meta-label">Capacidad máxima</div>
+          </div>
+          <div class="hero-meta-item">
+            <div class="hero-meta-value">SWF</div>
+            <div class="hero-meta-label">Krantechnik</div>
+          </div>
+          <div class="hero-meta-item">
+            <div class="hero-meta-value">AUTEC</div>
+            <div class="hero-meta-label">Radiocontroles</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== NOSOTROS ======== -->
+  <section class="section" id="nosotros">
+    <div class="container">
+      <div class="about-grid">
+        <div class="reveal">
+          <span class="section-tag">Quiénes somos</span>
+          <h2 class="section-title" style="margin-bottom:1.75rem;">
+            El socio técnico detrás de tu continuidad operacional.
+          </h2>
+          <div class="about-prose">
+            <p>
+              INDANER SpA existe para que la seguridad, confiabilidad y continuidad de tus equipos de izaje
+              dejen de ser una incógnita. Combinamos ingeniería, mantenimiento preventivo y correctivo,
+              modernización y pruebas de carga en un mismo equipo técnico.
+            </p>
+            <p>
+              Como representante oficial de <strong>SWF Krantechnik</strong> en Chile y distribuidor de
+              radiocontroles <strong>AUTEC</strong>, respaldamos cada servicio con estándares de fabricantes
+              líderes a nivel mundial.
+            </p>
+          </div>
+        </div>
+
+        <div class="reveal reveal-d2">
+          <div class="about-card">
+            <div class="about-card-header">
+              <div>
+                <div style="font-family:'IBM Plex Mono',monospace;font-size:0.5625rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:0.25rem;">Certificación vigente</div>
+                <div class="about-cert-name">ISO 9001:2015</div>
+              </div>
+              <span class="about-cert-badge">Auditado</span>
+            </div>
+            <p>
+              Trabajamos bajo un sistema de gestión de calidad auditado y certificado,
+              que respalda la trazabilidad de cada servicio y nuestro enfoque en mejora continua.
+            </p>
+            <div class="about-stats">
+              <div>
+                <div class="about-stat-label">Servicio</div>
+                <div class="about-stat-value">Preventivo & correctivo</div>
+              </div>
+              <div>
+                <div class="about-stat-label">Alcance</div>
+                <div class="about-stat-value">Nacional</div>
+              </div>
+              <div>
+                <div class="about-stat-label">Respaldo</div>
+                <div class="about-stat-value">SWF · AUTEC</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="hazard"></div>
+
+  <!-- ======== SERVICIOS ======== -->
+  <section class="section" id="servicios" style="background:#F8FAFC;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Servicios</span>
+        <h2 class="section-title">Servicio técnico especializado,<br>de punta a punta.</h2>
+        <p class="section-subtitle">Soluciones de ingeniería certificada para mantener tu planta operativa sin interrupciones.</p>
+      </div>
+
+      <!-- Selector interactivo de situación de planta -->
+      <div class="service-selector-bar reveal">
+        <span class="service-selector-label">Diagnóstico rápido:</span>
+        <button class="service-select-btn active" data-service="all">Todos</button>
+        <button class="service-select-btn" data-service="mnt">Falla / Urgencia</button>
+        <button class="service-select-btn" data-service="ins">Inspección ISO/NCh</button>
+        <button class="service-select-btn" data-service="mod">Tableros Antiguos</button>
+        <button class="service-select-btn" data-service="ast">Evaluación en Terreno</button>
+        <button class="service-select-btn" data-service="pry">Nuevos Puentes Grúa</button>
+      </div>
+
+      <div class="services-grid reveal reveal-d1">
+
+        <!-- MNT -->
+        <div class="service-cell" data-service-type="mnt">
+          <div class="service-top-bar">
+            <div class="service-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1000F9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <span class="service-ref">REF. MNT</span>
+          </div>
+          <h3>Mantenimiento de equipos de izaje</h3>
+          <ul>
+            <li>Mantenimiento preventivo y correctivo</li>
+            <li>Diagnóstico técnico especializado</li>
+            <li>Programas de mantenimiento periódico</li>
+          </ul>
+          <button class="service-expand-btn" data-toggle="scope-mnt" aria-expanded="false">
+            Ver alcance técnico <span class="chevron">↓</span>
+          </button>
+          <div class="service-scope-drawer" id="scope-mnt">
+            <div class="scope-detail-item">
+              <strong>Equipos:</strong> Puentes grúa, tecles de cable/cadena, plumas, pórticos.
+            </div>
+            <div class="scope-detail-item">
+              <strong>Entregable:</strong> Pauta de inspección física y reporte de componentes críticos.
+            </div>
+          </div>
+        </div>
+
+        <!-- INS -->
+        <div class="service-cell" data-service-type="ins">
+          <div class="service-top-bar">
+            <div class="service-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1000F9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <span class="service-ref">REF. INS</span>
+          </div>
+          <h3>Inspecciones y evaluación técnica</h3>
+          <ul>
+            <li>Inspecciones operacionales</li>
+            <li>Verificación estructural y NDT</li>
+            <li>Evaluación de seguridad</li>
+          </ul>
+          <button class="service-expand-btn" data-toggle="scope-ins" aria-expanded="false">
+            Ver alcance técnico <span class="chevron">↓</span>
+          </button>
+          <div class="service-scope-drawer" id="scope-ins">
+            <div class="scope-detail-item">
+              <strong>Normativa:</strong> NCh 2015, ISO 9001:2015, especificaciones de fabricante.
+            </div>
+            <div class="scope-detail-item">
+              <strong>Técnicas:</strong> Partículas magnéticas, ultrasonido, medición de desgaste de rieles.
+            </div>
+          </div>
+        </div>
+
+        <!-- MOD -->
+        <div class="service-cell" data-service-type="mod">
+          <div class="service-top-bar">
+            <div class="service-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1000F9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </svg>
+            </div>
+            <span class="service-ref">REF. MOD</span>
+          </div>
+          <h3>Modernización y repotenciación</h3>
+          <ul>
+            <li>Actualización de sistemas eléctricos</li>
+            <li>Normalización de tableros de control</li>
+            <li>Optimización de rendimiento y variadores</li>
+          </ul>
+          <button class="service-expand-btn" data-toggle="scope-mod" aria-expanded="false">
+            Ver alcance técnico <span class="chevron">↓</span>
+          </button>
+          <div class="service-scope-drawer" id="scope-mod">
+            <div class="scope-detail-item">
+              <strong>Componentes:</strong> Tableros IP65, variadores de velocidad, sistemas de pesaje.
+            </div>
+            <div class="scope-detail-item">
+              <strong>Beneficio:</strong> Reducción del 40% en desgaste mecánico por partidas suaves.
+            </div>
+          </div>
+        </div>
+
+        <!-- AST -->
+        <div class="service-cell" data-service-type="ast">
+          <div class="service-top-bar">
+            <div class="service-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1000F9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <span class="service-ref">REF. AST</span>
+          </div>
+          <h3>Asesoría técnica en terreno</h3>
+          <ul>
+            <li>Evaluación de estado de flota</li>
+            <li>Soluciones a medida operacional</li>
+            <li>Apoyo en decisiones de inversión</li>
+          </ul>
+          <button class="service-expand-btn" data-toggle="scope-ast" aria-expanded="false">
+            Ver alcance técnico <span class="chevron">↓</span>
+          </button>
+          <div class="service-scope-drawer" id="scope-ast">
+            <div class="scope-detail-item">
+              <strong>Cobertura:</strong> Operación a nivel nacional con ingenieros especialistas en izaje.
+            </div>
+            <div class="scope-detail-item">
+              <strong>Respaldo:</strong> Diagnóstico con respaldo directo de fábrica SWF Krantechnik.
+            </div>
+          </div>
+        </div>
+
+        <!-- PRY -->
+        <div class="service-cell" data-service-type="pry">
+          <div class="service-top-bar">
+            <div class="service-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1000F9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="6" width="20" height="8" rx="1"/>
+                <path d="M17 14v7"/>
+                <path d="M7 14v7"/>
+                <path d="M17 3v3"/>
+                <path d="M7 3v3"/>
+              </svg>
+            </div>
+            <span class="service-ref">REF. PRY</span>
+          </div>
+          <h3>Proyectos de izaje</h3>
+          <ul>
+            <li>Ingeniería de cálculo y diseño</li>
+            <li>Fabricación estructural certificada</li>
+            <li>Montaje, pruebas de carga y puesta en marcha</li>
+          </ul>
+          <button class="service-expand-btn" data-toggle="scope-pry" aria-expanded="false">
+            Ver alcance técnico <span class="chevron">↓</span>
+          </button>
+          <div class="service-scope-drawer" id="scope-pry">
+            <div class="scope-detail-item">
+              <strong>Alcance:</strong> Proyectos llave en mano hasta 250 toneladas de capacidad.
+            </div>
+            <div class="scope-detail-item">
+              <strong>Pruebas:</strong> Ensayos de carga dinámica y estática con masas certificadas.
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="service-cta-cell">
+          <div class="service-icon-box service-icon-box--accent">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h3>¿No sabes por dónde partir?</h3>
+          <p>Cuéntanos la falla o desafío de tu planta y te orientamos con el diagnóstico preciso.</p>
+          <a href="#contacto" class="link-arrow">Hablar con un técnico <span>→</span></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== PRODUCTOS ======== -->
+  <section class="section" id="productos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Productos y repuestos</span>
+        <h2 class="section-title">Equipos de izaje respaldados<br>por SWF Krantechnik.</h2>
+        <p class="section-subtitle">Polipastos, carros y componentes certificados. Repuestos multimarca en stock rápido.</p>
+      </div>
+
+      <div class="products-grid reveal reveal-d1">
+
+        <!-- Producto 1: NOVA² -->
+        <article class="product-card">
+          <div class="product-card-media product-card-media--studio">
+            <span class="product-card-badge">Hasta 10 t</span>
+            <img id="p-img-nova2" src="assets/img/productos/nova2.png" alt="Polipasto SWF NOVA²" class="product-card-img" loading="lazy">
+            <div class="product-thumb-strip">
+              <button class="product-thumb active" data-target="p-img-nova2" data-src="assets/img/productos/nova2.png" aria-label="Vista 1"></button>
+              <button class="product-thumb" data-target="p-img-nova2" data-src="assets/img/productos/nova2-3.png" aria-label="Vista 2"></button>
+              <button class="product-thumb" data-target="p-img-nova2" data-src="assets/img/productos/nova2-5.png" aria-label="Vista 3"></button>
+            </div>
+          </div>
+          <div class="product-card-content">
+            <div class="product-card-brand">SWF KRANTECHNIK</div>
+            <h3 class="product-card-title">Polipastos de cable Serie NOVA²</h3>
+            <p class="product-card-desc">
+              Última generación de polipastos de cable de acero y opción sintética. Monitorización continua del ángulo del cable y mayor vida útil de componentes.
+            </p>
+            <div class="product-card-specs">
+              <span class="product-spec-pill">Monorriel / Birriel</span>
+              <span class="product-spec-pill">Crane Intelligence</span>
+              <span class="product-spec-pill">Guía sintética</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 2: NOVA¹ -->
+        <article class="product-card">
+          <div class="product-card-media">
+            <span class="product-card-badge">Hasta 80 t</span>
+            <img id="p-img-nova1" src="assets/img/productos/nova1.png" alt="Polipasto SWF NOVA¹" class="product-card-img" loading="lazy">
+          </div>
+          <div class="product-card-content">
+            <div class="product-card-brand">SWF KRANTECHNIK</div>
+            <h3 class="product-card-title">Polipastos Alta Capacidad Serie NOVA¹</h3>
+            <p class="product-card-desc">
+              Aprovechamiento óptimo del espacio con altura de construcción reducida. Mantenimiento reducido y excelente estabilidad de carga.
+            </p>
+            <div class="product-card-specs">
+              <span class="product-spec-pill">Baja altura libre</span>
+              <span class="product-spec-pill">Variador de frecuencia</span>
+              <span class="product-spec-pill">Monitoreo térmico</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 3: CRABster -->
+        <article class="product-card">
+          <div class="product-card-media">
+            <span class="product-card-badge">Hasta 250 t</span>
+            <img id="p-img-crabster" src="assets/img/productos/CRABster-4.png" alt="Carro Abierto SWF CRABster" class="product-card-img" loading="lazy">
+            <div class="product-thumb-strip">
+              <button class="product-thumb active" data-target="p-img-crabster" data-src="assets/img/productos/CRABster-4.png" aria-label="Vista 1"></button>
+              <button class="product-thumb" data-target="p-img-crabster" data-src="assets/img/productos/CRABster-1.png" aria-label="Vista 2"></button>
+              <button class="product-thumb" data-target="p-img-crabster" data-src="assets/img/productos/CRABster-3.png" aria-label="Vista 3"></button>
+            </div>
+          </div>
+          <div class="product-card-content">
+            <div class="product-card-brand">SWF KRANTECHNIK</div>
+            <h3 class="product-card-title">Carros Abiertos Serie CRABster</h3>
+            <p class="product-card-desc">
+              Carro de elevación abierto de alto rendimiento para cargas pesadas y aplicaciones extremas en minería, celulosa y centrales hidroeléctricas.
+            </p>
+            <div class="product-card-specs">
+              <span class="product-spec-pill">Heavy Duty M7/M8</span>
+              <span class="product-spec-pill">Doble freno de disco</span>
+              <span class="product-spec-pill">4 ruedas motrices</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Bloque 4: Repuestos & Componentes -->
+        <article class="product-card product-card--featured">
+          <div class="product-card-media">
+            <span class="product-card-badge product-card-badge--accent">Stock Inmediato</span>
+            <img src="assets/img/productos/nova2-2.png" alt="Repuestos y componentes de izaje" class="product-card-img" loading="lazy">
+          </div>
+          <div class="product-card-content">
+            <div class="product-card-brand">DISTRIBUCIÓN &amp; STOCK</div>
+            <h3 class="product-card-title">Repuestos &amp; Componentes Multimarca</h3>
+            <p class="product-card-desc">
+              Suministro rápido de repuestos originales SWF y componentes multimarca para mantener la continuidad de tus operaciones de elevación.
+            </p>
+            <div class="product-card-specs">
+              <span class="product-spec-pill">Radiocontroles AUTEC</span>
+              <span class="product-spec-pill">Guiadores de cable</span>
+              <span class="product-spec-pill">Tecles de cadena</span>
+              <span class="product-spec-pill">Motores &amp; Frenos</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="hazard"></div>
+
+  <!-- ======== PROYECTOS ======== -->
+  <section class="section projects-section" id="proyectos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Proyectos</span>
+        <h2 class="section-title section-title--light">Casos reales, en entornos<br>industriales críticos.</h2>
+        <p class="section-subtitle section-subtitle--light">
+          Cada proyecto es una oportunidad para demostrar que la ingeniería de izaje no se improvisa.
+        </p>
+      </div>
+
+      <div class="projects-filter reveal">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="papelera">Papelera</button>
+        <button class="filter-btn" data-filter="hidroelectrico">Hidroeléctrico</button>
+        <button class="filter-btn" data-filter="celulosa">Celulosa</button>
+      </div>
+
+      <div class="projects-grid reveal reveal-d1">
+        <!-- Card 1 — Large -->
+        <article class="project-card project-card--large" data-category="papelera"
+          data-img="assets/img/img-1.jpg"
+          data-title="Montaje y puesta en servicio de equipos de izaje"
+          data-sector="Papelera" data-case="CASO 01"
+          data-desc="Instalación completa de puentes grúa y componentes asociados: alineación mecánica, carros, polipastos y sistemas de traslación, para asegurar continuidad operativa en planta."
+          data-spec1="SWF Krantechnik" data-spec2="ISO 9001:2015" data-spec3="Chile">
+          <div class="project-card-img-wrap">
+            <img src="assets/img/img-1.jpg" alt="Montaje de puente grúa en planta papelera" loading="lazy">
+            <div class="project-card-overlay"></div>
+          </div>
+          <div class="project-card-body">
+            <span class="project-sector">Papelera</span>
+            <h3>Montaje y puesta en servicio de equipos de izaje</h3>
+            <p>Instalación completa de puentes grúa y componentes asociados: alineación mecánica, carros, polipastos y sistemas de traslación.</p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="project-card" data-category="papelera"
+          data-img="assets/img/img-2.jpg"
+          data-title="Evaluación y reemplazo de cable de acero"
+          data-sector="Papelera" data-case="CASO 02"
+          data-desc="Ante desgaste detectado en el cable de un puente grúa, se ejecutó evaluación técnica y reemplazo conforme a especificaciones del fabricante y estándares de seguridad."
+          data-spec1="SWF Krantechnik" data-spec2="ISO 9001:2015" data-spec3="Chile">
+          <div class="project-card-img-wrap">
+            <img src="assets/img/img-2.jpg" alt="Puente grúa de 16 toneladas" loading="lazy">
+            <div class="project-card-overlay"></div>
+          </div>
+          <div class="project-card-body">
+            <span class="project-sector">Papelera</span>
+            <h3>Evaluación y reemplazo de cable de acero</h3>
+            <p>Evaluación técnica y reemplazo conforme a especificaciones del fabricante.</p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="project-card" data-category="hidroelectrico"
+          data-img="assets/img/img-3.jpg"
+          data-title="Mantenimiento preventivo en centrales hidroeléctricas"
+          data-sector="Hidroeléctrico" data-case="CASO 03"
+          data-desc="Inspección técnica integral y ensayos no destructivos por partículas magnéticas, detectando discontinuidades en componentes críticos sin afectar su integridad estructural."
+          data-spec1="SWF Krantechnik" data-spec2="ISO 9001:2015" data-spec3="Chile">
+          <div class="project-card-img-wrap">
+            <img src="assets/img/img-3.jpg" alt="Inspección de gancho de izaje" loading="lazy">
+            <div class="project-card-overlay"></div>
+          </div>
+          <div class="project-card-body">
+            <span class="project-sector">Hidroeléctrico</span>
+            <h3>Mantenimiento preventivo en centrales hidroeléctricas</h3>
+            <p>Inspección técnica integral y ensayos no destructivos en componentes críticos.</p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="project-card" data-category="celulosa"
+          data-img="assets/img/img-4.jpg"
+          data-title="Modernización integral de puente grúa"
+          data-sector="Celulosa" data-case="CASO 04"
+          data-desc="Reemplazo de sistemas de freno en izaje y traslación, más renovación de cableado y normalización eléctrica, tras años de operación sin intervención."
+          data-spec1="SWF Krantechnik" data-spec2="ISO 9001:2015" data-spec3="Chile">
+          <div class="project-card-img-wrap">
+            <img src="assets/img/img-4.jpg" alt="Puente grúa SWF modernizado" loading="lazy">
+            <div class="project-card-overlay"></div>
+          </div>
+          <div class="project-card-body">
+            <span class="project-sector">Celulosa</span>
+            <h3>Modernización integral de puente grúa</h3>
+            <p>Reemplazo de sistemas de freno, renovación de cableado y normalización eléctrica.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal de proyecto -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true">
+    <div class="modal-panel">
+      <button class="modal-close" aria-label="Cerrar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" />
+        </svg>
+      </button>
+      <img id="modal-img" src="" alt="">
+      <div class="modal-body">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+          <span id="modal-sector" class="section-tag" style="margin-bottom:0;"></span>
+          <span id="modal-case"
+            style="font-family:'IBM Plex Mono',monospace;font-size:0.625rem;color:rgba(255,255,255,0.35);letter-spacing:0.1em;"></span>
+        </div>
+        <h3 id="modal-title"
+          style="font-family:'Archivo',sans-serif;font-weight:700;font-size:1.25rem;color:#fff;margin-bottom:0.75rem;line-height:1.3;">
+        </h3>
+        <p id="modal-desc" style="font-size:0.875rem;line-height:1.7;color:rgba(255,255,255,0.5);"></p>
+        <div class="modal-specs">
+          <div>
+            <div class="modal-spec-label">Equipos</div>
+            <div class="modal-spec-value" id="modal-spec-1"></div>
+          </div>
+          <div>
+            <div class="modal-spec-label">Norma</div>
+            <div class="modal-spec-value" id="modal-spec-2"></div>
+          </div>
+          <div>
+            <div class="modal-spec-label">Ubicación</div>
+            <div class="modal-spec-value" id="modal-spec-3"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======== CONTACTO ======== -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="reveal">
+          <span class="section-tag">Contacto</span>
+          <h2 class="section-title" style="margin-bottom:1rem;">
+            Solicita una asesoría técnica especializada.
+          </h2>
+          <p class="section-subtitle" style="margin-bottom:2.5rem;">
+            Cuéntanos tu requerimiento y te contactamos con una solución eficiente, segura y adaptada a tu operación.
+          </p>
+
+          <div>
+            <a href="https://wa.me/56988062922" target="_blank" rel="noopener" class="contact-item">
+              <span class="contact-icon">
+                <img src="assets/img/icon-whatsapp.svg" width="16" height="16" alt="" aria-hidden="true">
+              </span>
+              <span>
+                <span class="contact-label">WhatsApp</span>
+                <span class="contact-value">+56 9 8806 2922</span>
+              </span>
+            </a>
+            <a href="tel:+56988062922" class="contact-item">
+              <span class="contact-icon">
+                <img src="assets/img/icon-phone.svg" width="14" height="14" alt="" aria-hidden="true">
+              </span>
+              <span>
+                <span class="contact-label">Teléfono</span>
+                <span class="contact-value">+56 9 8806 2922</span>
+              </span>
+            </a>
+            <a href="mailto:indaner@indaner.com" class="contact-item">
+              <span class="contact-icon">
+                <img src="assets/img/icon-email.svg" width="14" height="14" alt="" aria-hidden="true">
+              </span>
+              <span>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">indaner@indaner.com</span>
+              </span>
+            </a>
+            <div class="contact-item" style="cursor:default;">
+              <span class="contact-icon">
+                <img src="assets/img/icon-location.svg" width="14" height="14" alt="" aria-hidden="true">
+              </span>
+              <span>
+                <span class="contact-label">Ubicación</span>
+                <span class="contact-value">Lynch 1681, Los Ángeles</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal reveal-d2">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div>
+                <label for="f-nombre" class="form-label">Nombre completo</label>
+                <input id="f-nombre" name="nombre" type="text" required class="form-input">
+              </div>
+              <div>
+                <label for="f-empresa" class="form-label">Empresa</label>
+                <input id="f-empresa" name="empresa" type="text" class="form-input">
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="f-telefono" class="form-label">Teléfono</label>
+                <input id="f-telefono" name="telefono" type="tel" required class="form-input">
+              </div>
+              <div>
+                <label for="f-email" class="form-label">Email</label>
+                <input id="f-email" name="email" type="email" required class="form-input">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="f-tipo" class="form-label">Tipo de requerimiento</label>
+              <select id="f-tipo" name="tipo" required class="form-select">
+                <option value="" disabled selected>Selecciona una opción</option>
+                <option>Mantenimiento</option>
+                <option>Inspección</option>
+                <option>Modernización</option>
+                <option>Suministro de equipos</option>
+                <option>Repuestos</option>
+                <option>Proyecto completo</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="f-mensaje" class="form-label">Mensaje</label>
+              <textarea id="f-mensaje" name="mensaje" rows="4" class="form-textarea"></textarea>
+            </div>
+            <button type="submit" class="form-submit">Enviar solicitud</button>
+            <p id="form-status" style="display:none;font-family:'IBM Plex Mono',monospace;font-size:0.8125rem;margin-top:0.75rem;color:#1000F9;" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">INDANER<span>.</span></div>
+          <p class="footer-desc">Ingeniería, mantenimiento y suministro de equipos de izaje industrial.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Servicios</div>
+          <ul class="footer-links">
+            <li><a href="#servicios">Mantenimiento</a></li>
+            <li><a href="#servicios">Inspecciones</a></li>
+            <li><a href="#servicios">Modernización</a></li>
+            <li><a href="#servicios">Proyectos de izaje</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Empresa</div>
+          <ul class="footer-links">
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contacto</div>
+          <ul class="footer-links">
+            <li><span style="color:rgba(255,255,255,0.45);">Lynch 1681, Los Ángeles</span></li>
+            <li><span style="color:rgba(255,255,255,0.45);">+56 9 8806 2922</span></li>
+            <li><span style="color:rgba(255,255,255,0.45);">indaner@indaner.com</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hazard" style="margin-bottom:2rem;"></div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Indaner SpA. Todos los derechos reservados.</span>
+        <span>ISO 9001:2015 · Representante oficial SWF Krantechnik</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
