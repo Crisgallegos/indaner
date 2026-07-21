@@ -1361,6 +1361,38 @@ img { max-width: 100%; height: auto; display: block; }
 
 .footer-links a:hover { color: #1000F9; }
 
+/* Social buttons */
+.nav-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  opacity: 0.8;
+}
+
+.nav-social-link:hover {
+  opacity: 1;
+  transform: translateY(-1px);
+}
+
+.footer-social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+  transition: border-color 0.25s, background 0.25s, transform 0.2s;
+}
+
+.footer-social-btn:hover {
+  border-color: #1000F9;
+  background: rgba(16, 0, 249, 0.15);
+  transform: translateY(-2px);
+}
+
 .footer-bottom {
   display: flex;
   justify-content: space-between;
